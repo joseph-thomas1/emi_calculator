@@ -1,0 +1,45 @@
+<div class="register-container">
+	<div class="register-wrapper">
+		<div class="form-card">
+			<div class="form-header">
+				<h2>Create Your Account</h2>
+				<p>Join us and start calculating EMIs</p>
+			</div>
+			<form (ngSubmit)="register()">
+				<div class="form-group">
+					<label for="name">Full Name</label>
+					<input type="text" id="name" placeholder="John Doe" [(ngModel)]="user.name" name="name" required>
+					<span class="focus-border"></span>
+				</div>
+
+				<div class="form-group">
+					<label for="email">Email Address</label>
+					<input type="email" id="email" placeholder="your@email.com" [(ngModel)]="user.email" name="email" required>
+					<span class="focus-border"></span>
+				</div>
+
+				<div class="form-row">
+					<div class="form-group">
+						<label for="password">Password</label>
+						<input type="password" id="password" placeholder="Min 6 characters" [(ngModel)]="user.password" name="password" required>
+						<span class="focus-border"></span>
+					</div>
+
+					<div class="form-group">
+						<label for="confirm">Confirm Password</label>
+						<input type="password" id="confirm" placeholder="Confirm password" [(ngModel)]="confirmPassword" name="confirmPassword" required>
+						<span class="focus-border"></span>
+					</div>
+				</div>
+
+				<button type="submit" class="btn btn-primary full-width">Create Account</button>
+			</form>
+
+			<div class="divider">already registered?</div>
+
+			<div class="form-footer">
+				<p>Sign in to your account <a routerLink="/login" class="link-primary">here</a></p>
+			</div>
+		</div>
+	</div>
+</div>

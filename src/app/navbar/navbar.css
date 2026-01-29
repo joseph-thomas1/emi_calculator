@@ -1,0 +1,13 @@
+/* Simple navbar styles */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: linear-gradient(90deg,#4b6cb7,#182848);
+  color: #fff;
+}
+.nav .brand { font-weight: 700; font-size: 18px; }
+.nav .links a { color: #fff; margin-right: 12px; text-decoration: none; }
+.nav .links a:hover { text-decoration: underline; }
+.nav .links .logout { background: #ff6b6b; border: none; color: white; padding: 6px 10px; border-radius: 4px; cursor: pointer; }

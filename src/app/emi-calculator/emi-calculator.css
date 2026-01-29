@@ -1,0 +1,11 @@
+/* EMI calculator styles */
+.card { max-width:520px; margin:28px auto; padding:18px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.08); background:#fff; }
+.card h2 { margin-top:0; }
+.card label { display:block; margin-top:12px; color:#333; font-weight:600; }
+.card input { width:100%; padding:10px; margin-top:6px; border-radius:6px; border:1px solid #ddd; }
+.actions { margin-top:16px; }
+.btn { background:#4b6cb7; color:#fff; border:none; padding:10px 14px; border-radius:6px; cursor:pointer; }
+.btn.ghost { background:transparent; border:1px solid #ccc; color:#333; margin-left:8px; }
+.result { margin-top:16px; font-size:18px; }
+
+body { background:#f3f6fb; font-family:Segoe UI, Roboto, Arial, sans-serif; }

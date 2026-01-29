@@ -1,0 +1,22 @@
+<h2>EMI Calculator</h2>
+<div class="card">
+	<h2>EMI Calculator</h2>
+
+	<label>Loan amount (₹)</label>
+	<input type="number" placeholder="Loan Amount" [(ngModel)]="loanAmount">
+
+	<label>Interest rate (% per annum)</label>
+	<input type="number" placeholder="Interest Rate (%)" [(ngModel)]="interestRate">
+
+	<label>Tenure (months)</label>
+	<input type="number" placeholder="Tenure (Months)" [(ngModel)]="tenure">
+
+	<div class="actions">
+		<button class="btn" (click)="calculateEMI()">Calculate EMI</button>
+		<button class="btn ghost" (click)="reset()">Reset</button>
+	</div>
+
+	<div class="result" *ngIf="emi !== null">
+		<h3>Monthly EMI: ₹{{ emi | number:'1.2-2' }}</h3>
+	</div>
+</div>

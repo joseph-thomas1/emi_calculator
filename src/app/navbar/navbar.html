@@ -1,0 +1,10 @@
+<nav class="nav">
+	<div class="brand">EMI Calculator</div>
+	<div class="links">
+		<a routerLink="/">Home</a>
+		<a routerLink="/emi">Calculator</a>
+		<a routerLink="/register" *ngIf="!isLoggedIn()">Register</a>
+		<a routerLink="/login" *ngIf="!isLoggedIn()">Login</a>
+		<button class="logout" *ngIf="isLoggedIn()" (click)="logout()">Logout</button>
+	</div>
+</nav>
